@@ -1,0 +1,1 @@
+![Conexiones lógicas entre LCD QY-2004A y Arduino](http://arduino.alhin.de/images/LCD/Pinbelegung_HD44780.png)
